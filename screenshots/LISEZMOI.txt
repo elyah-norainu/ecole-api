@@ -1,5 +1,0 @@
-Placez ici vos captures d'écran avant de rendre l'archive :
-- swagger_1_liste_endpoints.png
-- swagger_2_test_reussi.png
-- swagger_3_test_erreur.png
-- postman_runner_100_vert.png
