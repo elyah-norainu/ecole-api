@@ -1,0 +1,25 @@
+/* Cursus — habillage Swagger UI : 60 % nuit vin, 30 % sang profond, 10 % champagne */
+html { background: linear-gradient(160deg, #080305 0%, #1a0a10 100%) fixed; }
+body { background: transparent !important; margin: 0; }
+.swagger-ui .topbar { display: none; }
+.swagger-ui { max-width: 1180px; margin: 28px auto; padding: 8px 28px 40px; background: #f8f4f2; border-radius: 16px; box-shadow: 0 20px 60px rgba(0,0,0,.45); font-family: "Segoe UI", system-ui, sans-serif; }
+.swagger-ui .info .title { color: #3b0a14; }
+.swagger-ui .info .title small.version-stamp { background: #7d1a2b; }
+.swagger-ui .scheme-container { background: transparent; box-shadow: none; padding: 12px 0; }
+.swagger-ui .btn.authorize { color: #2a1204; border: 0; background: linear-gradient(135deg, #f3dcb8, #c4854a); box-shadow: 0 0 14px rgba(196,133,74,.35); border-radius: 8px; font-weight: 600; }
+.swagger-ui .btn.authorize svg { fill: #2a1204; }
+.swagger-ui .btn.execute { background: linear-gradient(135deg, #f3dcb8, #c4854a); border: 0; color: #2a1204; box-shadow: 0 0 12px rgba(196,133,74,.3); }
+.swagger-ui .btn.cancel { border-color: #7d1a2b; color: #7d1a2b; }
+.swagger-ui .opblock-tag { border-bottom: 1px solid #e2d3cf; color: #3b0a14; }
+.swagger-ui .opblock { border-radius: 10px; }
+.swagger-ui .opblock.opblock-get { background: rgba(125,26,43,.07); border-color: #7d1a2b; }
+.swagger-ui .opblock.opblock-get .opblock-summary-method { background: #7d1a2b; }
+.swagger-ui .opblock.opblock-post { background: rgba(196,133,74,.08); border-color: #c4854a; }
+.swagger-ui .opblock.opblock-post .opblock-summary-method { background: #b27440; }
+.swagger-ui .opblock.opblock-put, .swagger-ui .opblock.opblock-patch { background: rgba(92,16,30,.06); border-color: #5c101e; }
+.swagger-ui .opblock.opblock-put .opblock-summary-method, .swagger-ui .opblock.opblock-patch .opblock-summary-method { background: #5c101e; }
+.swagger-ui .opblock.opblock-delete { background: rgba(80,40,30,.06); border-color: #7a3b2a; }
+.swagger-ui .opblock.opblock-delete .opblock-summary-method { background: #7a3b2a; }
+.swagger-ui section.models { border-color: #e2d3cf; }
+@media (max-width: 760px) { .swagger-ui { margin: 0; border-radius: 0; padding: 8px 12px 32px; } }
+.swagger-ui .swagger-ui { margin: 0; padding: 0; max-width: none; background: transparent; box-shadow: none; border-radius: 0; }
